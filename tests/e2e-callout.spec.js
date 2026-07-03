@@ -3,6 +3,9 @@ const { SecureBeeceptorDashboard } = require('../pages/SecureBeeceptorDashboard'
 const crypto = require('crypto');
 
 test.describe('Secure Enterprise Callout Verification Pipeline', () => {
+  // Give it 60 seconds since Beeceptor UI load can be slow and we wait for hydration
+  test.setTimeout(60000);
+  
   let contextDashboard;
 
   test.afterEach(async () => {

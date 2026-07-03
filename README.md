@@ -1,4 +1,6 @@
 # Secure Enterprise Callout Verification Pipeline
+[![Playwright Tests](https://github.com/sriram320/beeceptor-callout-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/sriram320/beeceptor-callout-automation/actions/workflows/playwright.yml)
+
 Automated end-to-end validation of Beeceptor's HTTP Callout Rule feature
 Built with Playwright (Node.js), Page Object Model, and Secure Ephemeral Architecture
 
@@ -19,7 +21,7 @@ The POM + ephemeral design ensures that tests are maintainable and safe. This pi
 
 ## Setup Instructions
 ```bash
-git clone https://github.com/<your-username>/beeceptor-callout-automation.git
+git clone https://github.com/sriram320/beeceptor-callout-automation.git
 cd beeceptor-callout-automation
 npm install
 cp .env.example .env
