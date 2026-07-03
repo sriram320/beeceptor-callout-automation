@@ -1,0 +1,19 @@
+{
+  "name": "beeceptor-callout-automation",
+  "version": "1.0.0",
+  "description": "Secure Enterprise Callout Verification Pipeline for Beeceptor HTTP Callout Rule automation",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["playwright", "automation", "beeceptor", "http-callout", "e2e-testing"]
+}
